@@ -1,0 +1,52 @@
+{
+ "slug": "home",
+ "url": "https://www.leicestershiresharedreading.org/",
+ "http_status": 200,
+ "html_bytes": 765617,
+ "text_chars": 7969,
+ "images_original": [
+  "https://static.wixstatic.com/media/11062b_5a2f6da1b7c44ce083e59d64f322294e~mv2.jpg",
+  "https://static.wixstatic.com/media/a1a926_3328d9e52aed4efcb9cb988525b08bfb%7Emv2_d_1596_1347_s_2.jpg",
+  "https://static.wixstatic.com/media/a1a926_3328d9e52aed4efcb9cb988525b08bfb~mv2_d_1596_1347_s_2.jpg",
+  "https://static.wixstatic.com/media/a1a926_49d9459e66514a88916bfd097433dfb4%7Emv2_d_3402_1914_s_2.jpg",
+  "https://static.wixstatic.com/media/a1a926_8028908e6bde4865bbc35d2e2ea1da21f000.jpg",
+  "https://static.wixstatic.com/media/a1a926_804f96548d0b4269b9f46c9a2d301aa5~mv2.jpeg",
+  "https://static.wixstatic.com/media/a1a926_f2f7f7a0ce3f41db9436afa043622b02~mv2.png"
+ ],
+ "images_all_variants": [
+  "https://static.wixstatic.com/media/11062b_5a2f6da1b7c44ce083e59d64f322294e~mv2.jpg/v1/crop/x_529,y_0,w_3064,h_3333/fill/w_220,h_239,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_5a2f6da1b7c44ce083e59d64f322294e~mv2.jpg",
+  "https://static.wixstatic.com/media/11062b_5a2f6da1b7c44ce083e59d64f322294e~mv2.jpg/v1/crop/x_529,y_0,w_3064,h_3333/fill/w_440,h_478,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_5a2f6da1b7c44ce083e59d64f322294e~mv2.jpg",
+  "https://static.wixstatic.com/media/a1a926_3328d9e52aed4efcb9cb988525b08bfb%7Emv2_d_1596_1347_s_2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/a1a926_3328d9e52aed4efcb9cb988525b08bfb%7Emv2_d_1596_1347_s_2.jpg",
+  "https://static.wixstatic.com/media/a1a926_3328d9e52aed4efcb9cb988525b08bfb%7Emv2_d_1596_1347_s_2.jpg/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/a1a926_3328d9e52aed4efcb9cb988525b08bfb%7Emv2_d_1596_1347_s_2.jpg",
+  "https://static.wixstatic.com/media/a1a926_3328d9e52aed4efcb9cb988525b08bfb%7Emv2_d_1596_1347_s_2.jpg/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/a1a926_3328d9e52aed4efcb9cb988525b08bfb%7Emv2_d_1596_1347_s_2.jpg",
+  "https://static.wixstatic.com/media/a1a926_3328d9e52aed4efcb9cb988525b08bfb~mv2_d_1596_1347_s_2.jpg/v1/fill/w_178,h_153,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/LSRLogoWhiteonGreyMaxRes_600_120217.jpg",
+  "https://static.wixstatic.com/media/a1a926_3328d9e52aed4efcb9cb988525b08bfb~mv2_d_1596_1347_s_2.jpg/v1/fill/w_356,h_306,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/LSRLogoWhiteonGreyMaxRes_600_120217.jpg",
+  "https://static.wixstatic.com/media/a1a926_49d9459e66514a88916bfd097433dfb4%7Emv2_d_3402_1914_s_2.jpg/v1/fit/w_2500,h_1330,al_c/a1a926_49d9459e66514a88916bfd097433dfb4%7Emv2_d_3402_1914_s_2.jpg",
+  "https://static.wixstatic.com/media/a1a926_8028908e6bde4865bbc35d2e2ea1da21f000.jpg/v1/fill/w_298,h_530,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/a1a926_8028908e6bde4865bbc35d2e2ea1da21f000.jpg",
+  "https://static.wixstatic.com/media/a1a926_8028908e6bde4865bbc35d2e2ea1da21f000.jpg/v1/fill/w_596,h_1060,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/a1a926_8028908e6bde4865bbc35d2e2ea1da21f000.jpg",
+  "https://static.wixstatic.com/media/a1a926_804f96548d0b4269b9f46c9a2d301aa5~mv2.jpeg/v1/fill/w_600,h_425,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/a1a926_804f96548d0b4269b9f46c9a2d301aa5~mv2.jpeg",
+  "https://static.wixstatic.com/media/a1a926_804f96548d0b4269b9f46c9a2d301aa5~mv2.jpeg/v1/fill/w_768,h_544,al_c,lg_1,q_85,enc_avif,quality_auto/a1a926_804f96548d0b4269b9f46c9a2d301aa5~mv2.jpeg",
+  "https://static.wixstatic.com/media/a1a926_f2f7f7a0ce3f41db9436afa043622b02~mv2.png/v1/crop/x_174,y_0,w_2563,h_1541/fill/w_1604,h_1046,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/GlenfieldJune2024_edited.png",
+  "https://static.wixstatic.com/media/a1a926_f2f7f7a0ce3f41db9436afa043622b02~mv2.png/v1/crop/x_174,y_0,w_2563,h_1541/fill/w_802,h_523,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/GlenfieldJune2024_edited.png"
+ ],
+ "links": [
+  "https://www.leicestershiresharedreading.org",
+  "https://www.leicestershiresharedreading.org/",
+  "https://www.leicestershiresharedreading.org/about-us",
+  "https://www.leicestershiresharedreading.org/apply-for-training",
+  "https://www.leicestershiresharedreading.org/available-roles",
+  "https://www.leicestershiresharedreading.org/contact",
+  "https://www.leicestershiresharedreading.org/copy-of-admin-volunteer-role-description",
+  "https://www.leicestershiresharedreading.org/file-share",
+  "https://www.leicestershiresharedreading.org/group-report",
+  "https://www.leicestershiresharedreading.org/how-to-get-involved",
+  "https://www.leicestershiresharedreading.org/our-groups",
+  "https://www.leicestershiresharedreading.org/volunteer-role-description",
+  "https://www.leicestershiresharedreading.org/what-are-the-benefits-of-shared-rea",
+  "https://www.leicestershiresharedreading.org/what-happens-in-shared-reading",
+  "https://www.leicestershiresharedreading.org/what-is-leicestershire-shared-readi",
+  "https://www.leicestershiresharedreading.org/what-we-do",
+  "https://www.leicestershiresharedreading.org/who-are-the-groups-for",
+  "mailto:leicssharedreading@gmail.com"
+ ]
+}

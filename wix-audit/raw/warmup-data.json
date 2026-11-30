@@ -1,0 +1,213 @@
+{
+ "platform": {
+  "ssrPropsUpdates": [
+   {
+    "comp-k17w4bvz": {
+     "items": [
+      {
+       "isVisible": true,
+       "isVisibleMobile": true,
+       "items": [],
+       "label": "Files",
+       "link": {
+        "href": "https://www.leicestershiresharedreading.org/profile/undefined/my-files",
+        "target": "_self",
+        "type": "DynamicPageLink"
+       }
+      },
+      {
+       "isVisible": true,
+       "isVisibleMobile": true,
+       "items": [],
+       "label": "My Account",
+       "link": {
+        "href": "https://www.leicestershiresharedreading.org/account/my-account",
+        "target": "_self",
+        "type": "DynamicPageLink"
+       }
+      },
+      {
+       "isVisible": true,
+       "isVisibleMobile": true,
+       "items": [],
+       "label": "Resources and inspiration",
+       "link": {
+        "href": "https://www.leicestershiresharedreading.org/account/new-page",
+        "target": "_self",
+        "type": "DynamicPageLink"
+       }
+      },
+      {
+       "isVisible": true,
+       "isVisibleMobile": true,
+       "items": [],
+       "label": "What's new?",
+       "link": {
+        "href": "https://www.leicestershiresharedreading.org/account/new-page-1",
+        "target": "_self",
+        "type": "DynamicPageLink"
+       }
+      },
+      {
+       "isVisible": true,
+       "isVisibleMobile": true,
+       "items": [],
+       "label": "Publicity materials",
+       "link": {
+        "href": "https://www.leicestershiresharedreading.org/account/new-page-2",
+        "target": "_self",
+        "type": "DynamicPageLink"
+       }
+      },
+      {
+       "isVisible": true,
+       "isVisibleMobile": true,
+       "items": [],
+       "label": "Copyright",
+       "link": {
+        "href": "https://www.leicestershiresharedreading.org/account/new-page-3",
+        "target": "_self",
+        "type": "DynamicPageLink"
+       }
+      },
+      {
+       "isVisible": true,
+       "isVisibleMobile": true,
+       "items": [],
+       "label": "The fine print ",
+       "link": {
+        "href": "https://www.leicestershiresharedreading.org/account/new-page-4",
+        "target": "_self",
+        "type": "DynamicPageLink"
+       }
+      },
+      {
+       "isVisible": true,
+       "isVisibleMobile": true,
+       "items": [],
+       "label": "Useful stuff for you",
+       "link": {
+        "href": "https://www.leicestershiresharedreading.org/account/new-page-5",
+        "target": "_self",
+        "type": "DynamicPageLink"
+       }
+      },
+      {
+       "isVisible": true,
+       "isVisibleMobile": true,
+       "items": [],
+       "label": "Coronavirus guidelines",
+       "link": {
+        "href": "https://www.leicestershiresharedreading.org/account/new-page-6",
+        "target": "_self",
+        "type": "DynamicPageLink"
+       }
+      },
+      {
+       "isVisible": true,
+       "isVisibleMobile": true,
+       "items": [],
+       "label": "Suggested Texts",
+       "link": {
+        "href": "https://www.leicestershiresharedreading.org/account/new-page-7",
+        "target": "_self",
+        "type": "DynamicPageLink"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "ssrStyleUpdates": [],
+  "ssrStructureUpdates": []
+ },
+ "pages": {
+  "compIdToTypeMap": {
+   "masterPage": "MasterPage",
+   "BACKGROUND_GROUP": "BackgroundGroup",
+   "SCROLL_TO_TOP": "Anchor",
+   "SCROLL_TO_BOTTOM": "Anchor",
+   "SKIP_TO_CONTENT_BTN": "SkipToContentButton",
+   "SITE_HEADER": "HeaderContainer",
+   "comp-k1dp04x5": "WPhoto",
+   "SITE_STRUCTURE_WRichText_0": "WRichText",
+   "comp-k17w4br6": "LoginSocialBar",
+   "comp-k1dpsm9n": "WRichText",
+   "DrpDwnMn0": "DropDownMenu",
+   "comp-mmcahys7": "StripColumnsContainer",
+   "comp-mmcahysx": "Column",
+   "comp-mmcapkbc": "WRichText",
+   "comp-mmcaj18g": "WRichText",
+   "PAGES_CONTAINER": "PagesContainer",
+   "SITE_PAGES": "PageGroup",
+   "soapAfterPagesContainer": "MeshGroup",
+   "CONTROLLER_COMP_CUSTOM_ID": "AppController",
+   "SOSP_CONTAINER_CUSTOM_ID": "Container",
+   "comp-k17w4c7u": "tpaWidgetNative",
+   "comp-k17w4bvz": "VerticalMenu",
+   "SITE_FOOTER": "FooterContainer",
+   "WRchTxtb": "WRichText",
+   "mainPage": "Page",
+   "pageBackground_mainPage": "PageBackground",
+   "ContainermainPage": "Group",
+   "comp-mao4ofae": "ClassicSection",
+   "comp-mao4p2p3": "WRichText",
+   "comp-mao4rute": "WRichText",
+   "comp-l7qaw7oa": "ClassicSection",
+   "comp-l7qawvui": "WPhoto",
+   "comp-mx38poha": "ClassicSection",
+   "comp-mx38pwpu": "Container",
+   "comp-mx38rd7o": "WRichText",
+   "comp-mx38rrs8": "WRichText",
+   "comp-mmcalslz": "ClassicSection",
+   "comp-mmcbp80m": "Container",
+   "comp-mmcbqi6n": "WRichText",
+   "comp-mvz8o2bv": "WPhoto",
+   "comp-mmcbmfl1": "ClassicSection",
+   "comp-l7q94jni": "ClassicSection",
+   "comp-l7q952c5": "WRichText",
+   "comp-l7t3q3vj": "WRichText",
+   "comp-l7q9be6p": "ClassicSection",
+   "comp-l3ludkkn": "Container",
+   "comp-l3luepk1": "WRichText",
+   "comp-mapm9623": "Container",
+   "comp-l5ihnqr7": "WRichText",
+   "comp-mhyw6tm9": "WRichText",
+   "comp-mmoy5d2w": "WPhoto",
+   "comp-mbsgkr21": "MediaPlayer",
+   "VideoBox_dummy_comp-mbsgkr21": "VideoBox",
+   "comp-mbsgkr4i": "MediaOverlayControls",
+   "comp-mbsgkr4o": "MediaControls",
+   "comp-kybsu16s": "Container",
+   "comp-kybsv66b": "WRichText",
+   "comp-mbz7k2eg": "SiteButton",
+   "comp-mmox6glc": "ClassicSection",
+   "comp-mmox6ktw": "WRichText",
+   "comp-l6drbplb": "ClassicSection",
+   "comp-ky8w1hch": "StripColumnsContainer",
+   "comp-ky8w1hfi": "Column",
+   "comp-ki5rn8c0": "WRichText",
+   "comp-l6drbplb1": "ClassicSection",
+   "comp-krevwd0p": "Container",
+   "comp-kvkxvl5u": "WRichText",
+   "comp-krevzkd7": "WRichText",
+   "DYNAMIC_STRUCTURE_CONTAINER": "DynamicStructureContainer",
+   "site-root": "DivWithChildren",
+   "main_MF": "DivWithChildren",
+   "mainPage_wrapper": "PageMountUnmount",
+   "mainPage_wrapper_background": "PageMountUnmount"
+  }
+ },
+ "appsWarmupData": {
+  "14cc59bc-f0b7-15b8-e1c7-89ce41d0e0c9": {
+   "initialData": {
+    "counters": {},
+    "roles": {}
+   }
+  }
+ },
+ "ooi": {
+  "failedInSsr": {}
+ },
+ "builderComponentsWarmupData": {}
+}

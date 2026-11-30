@@ -1,0 +1,39 @@
+{
+ "slug": "group-report",
+ "url": "https://www.leicestershiresharedreading.org/group-report",
+ "http_status": 200,
+ "html_bytes": 601512,
+ "text_chars": 2820,
+ "images_original": [
+  "https://static.wixstatic.com/media/a1a926_3328d9e52aed4efcb9cb988525b08bfb%7Emv2_d_1596_1347_s_2.jpg",
+  "https://static.wixstatic.com/media/a1a926_3328d9e52aed4efcb9cb988525b08bfb~mv2_d_1596_1347_s_2.jpg",
+  "https://static.wixstatic.com/media/a1a926_49d9459e66514a88916bfd097433dfb4%7Emv2_d_3402_1914_s_2.jpg"
+ ],
+ "images_all_variants": [
+  "https://static.wixstatic.com/media/a1a926_3328d9e52aed4efcb9cb988525b08bfb%7Emv2_d_1596_1347_s_2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/a1a926_3328d9e52aed4efcb9cb988525b08bfb%7Emv2_d_1596_1347_s_2.jpg",
+  "https://static.wixstatic.com/media/a1a926_3328d9e52aed4efcb9cb988525b08bfb%7Emv2_d_1596_1347_s_2.jpg/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/a1a926_3328d9e52aed4efcb9cb988525b08bfb%7Emv2_d_1596_1347_s_2.jpg",
+  "https://static.wixstatic.com/media/a1a926_3328d9e52aed4efcb9cb988525b08bfb%7Emv2_d_1596_1347_s_2.jpg/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/a1a926_3328d9e52aed4efcb9cb988525b08bfb%7Emv2_d_1596_1347_s_2.jpg",
+  "https://static.wixstatic.com/media/a1a926_3328d9e52aed4efcb9cb988525b08bfb~mv2_d_1596_1347_s_2.jpg/v1/fill/w_178,h_153,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/LSRLogoWhiteonGreyMaxRes_600_120217.jpg",
+  "https://static.wixstatic.com/media/a1a926_3328d9e52aed4efcb9cb988525b08bfb~mv2_d_1596_1347_s_2.jpg/v1/fill/w_356,h_306,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/LSRLogoWhiteonGreyMaxRes_600_120217.jpg",
+  "https://static.wixstatic.com/media/a1a926_49d9459e66514a88916bfd097433dfb4%7Emv2_d_3402_1914_s_2.jpg/v1/fit/w_2500,h_1330,al_c/a1a926_49d9459e66514a88916bfd097433dfb4%7Emv2_d_3402_1914_s_2.jpg"
+ ],
+ "links": [
+  "https://www.leicestershiresharedreading.org",
+  "https://www.leicestershiresharedreading.org/about-us",
+  "https://www.leicestershiresharedreading.org/apply-for-training",
+  "https://www.leicestershiresharedreading.org/available-roles",
+  "https://www.leicestershiresharedreading.org/contact",
+  "https://www.leicestershiresharedreading.org/copy-of-admin-volunteer-role-description",
+  "https://www.leicestershiresharedreading.org/file-share",
+  "https://www.leicestershiresharedreading.org/group-report",
+  "https://www.leicestershiresharedreading.org/how-to-get-involved",
+  "https://www.leicestershiresharedreading.org/our-groups",
+  "https://www.leicestershiresharedreading.org/volunteer-role-description",
+  "https://www.leicestershiresharedreading.org/what-are-the-benefits-of-shared-rea",
+  "https://www.leicestershiresharedreading.org/what-happens-in-shared-reading",
+  "https://www.leicestershiresharedreading.org/what-is-leicestershire-shared-readi",
+  "https://www.leicestershiresharedreading.org/what-we-do",
+  "https://www.leicestershiresharedreading.org/who-are-the-groups-for",
+  "mailto:leicssharedreading@gmail.com"
+ ]
+}
