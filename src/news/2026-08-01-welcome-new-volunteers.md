@@ -2,7 +2,7 @@
 layout: post.njk
 title: "Welcome to our newest volunteers"
 date: 2026-08-01
-badge: "2026"
+badge: "August 2026"
 description: "A warm welcome to Rowan, our newest Reader Leader, and to Stephanie, our new Volunteer Leader."
 permalink: news/{{ page.fileSlug }}/
 ---
