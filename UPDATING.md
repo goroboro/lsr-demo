@@ -25,7 +25,6 @@ version, so nothing is ever lost.
 | I want to change… | Edit this file |
 |---|---|
 | A news item (add new, edit old) | `src/news/` — one file per item |
-| A line in the amber “Latest news” ribbon (top of home page) | `src/strip/` — one file per line |
 | Group times, addresses, notes | `src/groups.html` |
 | "What happens in a group" text | `src/what-happens.html` |
 | Volunteering / roles / application steps | `src/get-involved.html` |
@@ -59,31 +58,9 @@ the site builder — they're notes/templates, not live pages.
    ```
 
 4. Commit. The new item appears on the home page automatically (newest first)
-   and gets its own page too.
-
-## Editing the “Latest news” ribbon (top of home page)
-
-The short lines in the amber band are separate from the news items below —
-each one is a small file in `src/strip/` (e.g. `val-awards.md`).
-
-1. To change a line: open its file in `src/strip/` on GitHub, edit the text,
-   commit.
-2. To add a line: create a new file, e.g. `new-groups.md`, with contents
-   like:
-
-   ```
-   ---
-   permalink: false
-   order: 3
-   ---
-   Our new **Market Harborough** group starts 3 March — [see our groups](groups.html).
-   ```
-
-3. `order` controls the position (1 = first, 2 = second, …). Plain Markdown
-   works in the line: `**bold**`, [a link](groups.html), and so on.
-4. To remove a line, delete its file.
-
-No need to touch any HTML.
+   and gets its own page too. The two most recent items also show, as
+   headlines, in the amber ribbon at the top of the home page — there is
+   nothing else to edit.
 
 ## Editing a group's details
 

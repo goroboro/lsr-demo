@@ -21,9 +21,9 @@ description: "Leicestershire Shared Reading runs free, weekly 'Make Friends, wit
 
     <div class="news-strip" role="region" aria-label="Latest news">
       <div class="container">
-        {# One-liners from src/strip/*.md (see UPDATING.md). #}
-        {% for item in collections.strip %}
-        <div class="strip-item">{{ item.templateContent | trim | safe }}</div>
+        {# The two most recent news items (src/news/), as headlines. #}
+        {% for post in collections.news | first(2) %}
+        <div class="strip-item"><a href="{{ post.url | replace("/", "", 1) }}">{{ post.data.title }}</a></div>
         {% endfor %}
       </div>
     </div>
@@ -86,8 +86,8 @@ description: "Leicestershire Shared Reading runs free, weekly 'Make Friends, wit
           <h2 id="latest-news">What&rsquo;s been happening at LSR</h2>
         </div>
         <div class="grid grid-3">
-          {# Newest first; every file in src/news/ appears here automatically #}
-          {% for post in collections.news %}
+          {# Newest first; every file in src/news/ appears here automatically (max 6). #}
+          {% for post in collections.news | first(6) %}
           <article class="card">
             <span class="badge badge-amber">{{ post.data.badge }}</span>
             <h3><a href="{{ post.url | replace("/", "", 1) }}" style="color:inherit;">{{ post.data.title }}</a></h3>

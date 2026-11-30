@@ -7,24 +7,19 @@ module.exports = function (eleventyConfig) {
   // Copy the assets folder (css, images) straight into the built site.
   eleventyConfig.addPassthroughCopy("assets");
 
+  // `first(n)` — take the first n items of a list (Nunjucks' own "slice"
+  // filter splits into columns, which is not what we want).
+  eleventyConfig.addFilter("first", (arr, n) => (arr || []).slice(0, n));
+
   // The "news" collection: every .md file in src/news/, newest first.
-  // The home page renders these as the "Latest news" cards.
+  // The home page renders these as the "Latest news" cards, and the two
+  // most recent ones appear in the amber news ribbon.
   // (Skip template files whose names start with an underscore, e.g. _template.md.)
   eleventyConfig.addCollection("news", (collection) =>
     collection
       .getFilteredByGlob("src/news/*.md")
       .filter((t) => !path.basename(t.inputPath).startsWith("_"))
       .sort((a, b) => (b.data.date > a.data.date ? 1 : -1))
-  );
-
-  // The "strip" collection: one-liner items in src/strip/, shown in the
-  // amber news ribbon on the home page. Order is set by the `order` field
-  // in each file's front matter (lower = first). The file body (Markdown)
-  // is the line itself.
-  eleventyConfig.addCollection("strip", (collection) =>
-    collection
-      .getFilteredByGlob("src/strip/*.md")
-      .sort((a, b) => (a.data.order ?? 99) - (b.data.order ?? 99))
   );
 
   return {

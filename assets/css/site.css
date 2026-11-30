@@ -326,10 +326,10 @@ a:hover { color: var(--teal); opacity: 0.85; }
   padding-top: 12px;
   padding-bottom: 12px;
 }
-/* Each line is one flex item (from src/strip/*.md); the bullet is a
-   pseudo-element so it can never drift onto a wrapped line. */
+/* Each line is one flex item (the two most recent news headlines);
+   the bullet is a pseudo-element so it can never drift onto a
+   wrapped line. */
 .strip-item { padding-right: 26px; }
-.strip-item p { margin: 0; }
 .strip-item::before {
   content: "";
   display: inline-block;
