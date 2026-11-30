@@ -1,0 +1,132 @@
+---
+permalink: join-zoom.html
+title: "Register interest in a Zoom group | Leicestershire Shared Reading"
+description: "Register your interest in a Leicestershire Shared Reading Zoom group and the group leader will email you the joining details."
+---
+{% extends "base.njk" %}
+{% block content %}
+
+    <section class="page-hero" aria-label="Page heading">
+      <div class="container">
+        <span class="eyebrow">Zoom groups</span>
+        <h1 id="zoom-heading">Register your interest in a Zoom group</h1>
+        <p>Fill in the short form below. Your details go straight to the group, and the leader will reply to your email with the Zoom link &mdash; or the phone-in details for the Wednesday evening group, if you prefer to join by telephone.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="form-narrow">
+          <form id="zoom-form" class="form-grid" novalidate>
+            <div class="field" id="group-field">
+              <label for="group-select">Which Zoom group?</label>
+              <select id="group-select" name="group" required>
+                <option value="" selected>Choose a group&hellip;</option>
+                <option>Monday Morning Zoom Group</option>
+                <option>Wednesday Evening Zoom Group</option>
+                <option>Thursday Afternoon Zoom Group</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="zoom-name">Your name</label>
+              <input type="text" id="zoom-name" name="name" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="zoom-email">Your email address</label>
+              <input type="email" id="zoom-email" name="email" autocomplete="email" required>
+              <p class="form-note">The group leader will reply to this address with the joining details, so it&rsquo;s worth double-checking it.</p>
+            </div>
+            <div class="field">
+              <label for="zoom-mobile">Mobile number <span class="optional">(optional)</span></label>
+              <input type="tel" id="zoom-mobile" name="mobile" autocomplete="tel">
+            </div>
+            {# FormSubmit fields: the subject line and the Reply-To address. #}
+            <input type="hidden" name="_subject" id="zoom-subject" value="">
+            <input type="hidden" name="_replyto" id="zoom-replyto" value="">
+            <p>
+              <button type="submit" class="btn btn-primary" id="zoom-submit">Send my details</button>
+            </p>
+            <p class="form-note">Your details are sent to the shared LSR Zoom groups mailbox and are used only to get you the joining details for the group.</p>
+          </form>
+
+          <div class="card" id="zoom-success" hidden>
+            <h2 class="mt-0" style="font-size:1.5rem;">Thanks &mdash; we&rsquo;ve got your details</h2>
+            <p>The group leader will reply to your email with the Zoom link or phone-in details, so keep an eye on your inbox (and the spam folder) over the next couple of days.</p>
+            <p>If you don&rsquo;t hear from us, please <a href="contact.html">get in touch</a> and we&rsquo;ll chase it up.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+{% endblock %}
+
+{% block scripts %}
+  <script>
+    // Interest form for the Zoom groups.
+    //
+    // Delivery: FormSubmit (free, no account). The POST goes to
+    // https://formsubmit.co/ajax/<mailbox>, which emails the fields to
+    // lsrvirtualgroups@gmail.com. Two hidden fields shape that email:
+    //   _subject  -> "<Zoom Group Name> Attendance Request"
+    //   _replyto  -> the visitor's email, so the group leader can simply
+    //                press Reply to send the Zoom invitation.
+    //
+    // NOTE: the very first submission triggers a one-time activation
+    // email to lsrvirtualgroups@gmail.com; someone with access to that
+    // mailbox must click its link once to switch the mailbox on.
+    (function () {
+      var GROUPS = [
+        'Monday Morning Zoom Group',
+        'Wednesday Evening Zoom Group',
+        'Thursday Afternoon Zoom Group'
+      ];
+      var form = document.getElementById('zoom-form');
+      if (!form) return;
+      var heading = document.getElementById('zoom-heading');
+      var groupField = document.getElementById('group-field');
+      var select = document.getElementById('group-select');
+      var subject = document.getElementById('zoom-subject');
+      var replyto = document.getElementById('zoom-replyto');
+      var success = document.getElementById('zoom-success');
+      var btn = document.getElementById('zoom-submit');
+
+      // Linked from a group card with ?group=<name>: pre-select it and
+      // drop the chooser, so the page names the group in the heading.
+      var fromUrl = (new URLSearchParams(window.location.search).get('group') || '').trim().toLowerCase();
+      var preselected = GROUPS.find(function (g) { return g.toLowerCase() === fromUrl; });
+      if (preselected) {
+        select.value = preselected;
+        groupField.hidden = true;
+        heading.textContent = 'Register your interest in the ' + preselected;
+      }
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!form.checkValidity()) { form.reportValidity(); return; }
+        subject.value = select.value + ' Attendance Request';
+        replyto.value = form.email.value;
+        btn.disabled = true;
+        btn.textContent = 'Sending\u2026';
+        fetch('https://formsubmit.co/ajax/lsrvirtualgroups@gmail.com', {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { Accept: 'application/json' }
+        })
+          .then(function (res) { return res.json(); })
+          .then(function (data) {
+            if (data && data.success) {
+              form.hidden = true;
+              success.hidden = false;
+            } else {
+              throw new Error('unexpected response');
+            }
+          })
+          .catch(function () {
+            alert('Sorry \u2014 we couldn\u2019t send your details just now. Please try again in a moment, or email us at leicssharedreading@gmail.com and we\u2019ll sort it out.');
+            btn.disabled = false;
+            btn.textContent = 'Send my details';
+          });
+      });
+    })();
+  </script>
+{% endblock %}

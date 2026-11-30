@@ -605,6 +605,8 @@ a:hover { color: var(--teal); opacity: 0.85; }
 /* Forms */
 
 .form-grid { display: grid; gap: 18px; }
+.form-narrow { max-width: 640px; margin: 0 auto; }
+.form-grid .optional { font-weight: 400; color: var(--muted); }
 
 .field label {
   display: block;

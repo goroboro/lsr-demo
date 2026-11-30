@@ -31,6 +31,7 @@ npm run serve     # http://localhost:8080 with live reload
 | `src/get-involved.html` | Three ways in: join a group, Reader Leader role + 5-step application, steering group (incl. Fundraising Leader vacancy) |
 | `src/_includes/sample-report.njk` | The sample group report — a component embedded on the What happens page (`what-happens.html#sample-report`) |
 | `src/contact.html` | Contact form (currently composes a pre-filled email; swap for a real endpoint later), phone numbers, Zoom-link help |
+| `src/join-zoom.html` | Zoom-group interest form (name, email, optional mobile). Delivered via FormSubmit to `lsrvirtualgroups@gmail.com`; subject is `"<Zoom Group Name> Attendance Request"` and Reply-To is set to the visitor's email so the group leader can reply with the Zoom link. Links in with `?group=<Zoom Group Name>`. |
 | `src/news/*.md` | **News posts — one Markdown file each.** New file = new item on the home page automatically (newest first) + its own page. `_template.md` is a fill-in example, never rendered. |
 | `src/quotes/*.md` | **Member quotes — one Markdown file each.** New file = new quote in the home page carousel. Optional `attribution:` in the front matter shows a name/role under the quote. |
 | `src/_includes/base.njk` | Shared head, header/nav, footer (nav labels + footer text live here) |
