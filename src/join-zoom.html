@@ -40,9 +40,11 @@ description: "Register your interest in a Leicestershire Shared Reading Zoom gro
               <label for="zoom-mobile">Mobile number <span class="optional">(optional)</span></label>
               <input type="tel" id="zoom-mobile" name="mobile" autocomplete="tel">
             </div>
-            {# FormSubmit fields: the subject line and the Reply-To address. #}
+            {# FormSubmit fields: the subject line, the Reply-To address,
+               and a honeypot that spambots fill in (silently discards them). #}
             <input type="hidden" name="_subject" id="zoom-subject" value="">
             <input type="hidden" name="_replyto" id="zoom-replyto" value="">
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
             <p>
               <button type="submit" class="btn btn-primary" id="zoom-submit">Send my details</button>
             </p>
