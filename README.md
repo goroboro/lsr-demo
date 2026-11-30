@@ -24,7 +24,7 @@ npm run serve     # http://localhost:8080 with live reload
 
 | Where | What |
 |---|---|
-| `src/index.html` | Home: hero, news strip (auto: two latest headlines), who we are, how it works, latest news (auto from `src/news/`, max 6), quotes, what we read, volunteer CTA |
+| `src/index.html` | Home: hero, news strip (auto: two latest headlines), who we are, how it works, latest news (auto from `src/news/`, max 6), quotes carousel (auto from `src/quotes/`), what we read, volunteer CTA |
 | `src/what-happens.html` | What happens in a shared reading group (+ the Zoom session video) |
 | `src/about.html` | Aims, governance, funding (+ the LCC interview video) |
 | `src/groups.html` | All nine groups (6 library, 3 Zoom) with times, addresses and booking notes |
@@ -33,6 +33,7 @@ npm run serve     # http://localhost:8080 with live reload
 | `src/volunteers-area.html` | Placeholder for the future private volunteer area |
 | `src/contact.html` | Contact form (currently composes a pre-filled email; swap for a real endpoint later), phone numbers, Zoom-link help |
 | `src/news/*.md` | **News posts — one Markdown file each.** New file = new item on the home page automatically (newest first) + its own page. `_template.md` is a fill-in example, never rendered. |
+| `src/quotes/*.md` | **Member quotes — one Markdown file each.** New file = new quote in the home page carousel. Optional `attribution:` in the front matter shows a name/role under the quote. |
 | `src/_includes/base.njk` | Shared head, header/nav, footer (nav labels + footer text live here) |
 | `src/_includes/post.njk` | Layout every news post renders through |
 | `eleventy.config.js` | Build config (news collection, asset copy) |

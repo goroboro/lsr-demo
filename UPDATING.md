@@ -62,6 +62,25 @@ the site builder — they're notes/templates, not live pages.
    headlines, in the amber ribbon at the top of the home page — there is
    nothing else to edit.
 
+## Editing quotes (“In our members’ words”)
+
+Each quote on the home page is a small file in `src/quotes/`.
+
+1. To add a quote, create a new file there (e.g. `new-quote.md`):
+
+   ```
+   ---
+   permalink: false
+   attribution: "Jane, Reader Leader"   (this line is optional)
+   ---
+
+   The text of the quote.
+   ```
+
+2. To change or remove a quote, edit or delete its file.
+3. The home page shows them one at a time: a different quote starts on
+   each page load, and the arrows on the page browse through all of them.
+
 ## Editing a group's details
 
 Open `src/groups.html`, find the group's card, and change the text between the

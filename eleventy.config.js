@@ -11,6 +11,14 @@ module.exports = function (eleventyConfig) {
   // filter splits into columns, which is not what we want).
   eleventyConfig.addFilter("first", (arr, n) => (arr || []).slice(0, n));
 
+  // The "quotes" collection: one Markdown file per quote in src/quotes/,
+  // shown in the "In our members' words" carousel on the home page.
+  // Optional `attribution` in the front matter renders as a footer line.
+  eleventyConfig.addCollection("quotes", (collection) =>
+    collection
+      .getFilteredByGlob("src/quotes/*.md")
+      .sort((a, b) => a.inputPath.localeCompare(b.inputPath))
+  );
   // The "news" collection: every .md file in src/news/, newest first.
   // The home page renders these as the "Latest news" cards, and the two
   // most recent ones appear in the amber news ribbon.

@@ -104,31 +104,21 @@ description: "Leicestershire Shared Reading runs free, weekly 'Make Friends, wit
           <span class="eyebrow">What people say</span>
           <h2 id="what-people-say">In our members&rsquo; words</h2>
         </div>
-        <div class="grid grid-3">
+        {# Quotes from src/quotes/*.md (one file each). The script below
+           turns the list into a simple carousel; a different quote starts
+           on each visit. #}
+        <div class="quote-carousel">
+          {% for q in collections.quotes %}
           <blockquote class="quote">
-            <p>I am so glad I saw the poster in the library. Joining this group is the best thing I have done for me for years. It has made the world of difference to me, I just love it. Thank you everyone.</p>
-            <footer>&mdash; group member</footer>
+            {{ q.templateContent | trim | safe }}
+            {% if q.data.attribution %}<footer>&mdash; {{ q.data.attribution }}</footer>{% endif %}
           </blockquote>
-          <blockquote class="quote">
-            <p>I feel I can express my opinions without feeling that I would be judged. I enjoy the positive responses I receive from my group. It makes me feel I belong to something.</p>
-            <footer>&mdash; group member</footer>
-          </blockquote>
-          <blockquote class="quote">
-            <p>The reading groups are a different kind of medicine, and it&rsquo;s through them that I&rsquo;ve found a way back to life.</p>
-            <footer>&mdash; group member</footer>
-          </blockquote>
-          <blockquote class="quote">
-            <p>For a while you can forget what&rsquo;s going on in the world and have company.</p>
-            <footer>&mdash; group member</footer>
-          </blockquote>
-          <blockquote class="quote">
-            <p>I look forward to meeting other members and chatting. I feel we have come to know each other quite well over the years.</p>
-            <footer>&mdash; group member</footer>
-          </blockquote>
-          <blockquote class="quote">
-            <p>What I love about Shared Reading groups is that everyone is welcome and everyone is valued, reading sessions are accessible to all and are non-judgmental. The story or poem is always kept at the centre of the discussion.</p>
-            <footer>&mdash; Helena, Reader Leader</footer>
-          </blockquote>
+          {% endfor %}
+          <div class="quote-nav">
+            <button type="button" class="quote-btn" data-dir="-1" aria-label="Previous quote">&larr;</button>
+            <span class="quote-count" aria-hidden="true"></span>
+            <button type="button" class="quote-btn" data-dir="1" aria-label="Next quote">&rarr;</button>
+          </div>
         </div>
       </div>
     </section>
@@ -173,4 +163,30 @@ description: "Leicestershire Shared Reading runs free, weekly 'Make Friends, wit
       </div>
     </section>
 
+{% endblock %}
+
+{% block scripts %}
+  <script>
+    // Minimal quote carousel: shows one quote at a time, starting on a
+    // random one each visit. Prev/next buttons wrap around.
+    (function () {
+      var box = document.querySelector('.quote-carousel');
+      if (!box) return;
+      var quotes = Array.prototype.slice.call(box.querySelectorAll('.quote'));
+      if (quotes.length < 2) return;
+      var count = box.querySelector('.quote-count');
+      var idx = Math.floor(Math.random() * quotes.length);
+      function render() {
+        quotes.forEach(function (q, i) { q.hidden = i !== idx; });
+        if (count) count.textContent = (idx + 1) + ' / ' + quotes.length;
+      }
+      Array.prototype.forEach.call(box.querySelectorAll('.quote-btn'), function (btn) {
+        btn.addEventListener('click', function () {
+          idx = (idx + Number(btn.dataset.dir) + quotes.length) % quotes.length;
+          render();
+        });
+      });
+      render();
+    })();
+  </script>
 {% endblock %}
