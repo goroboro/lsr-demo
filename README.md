@@ -24,7 +24,7 @@ npm run serve     # http://localhost:8080 with live reload
 
 | Where | What |
 |---|---|
-| `src/index.html` | Home: hero, news strip (auto: two latest headlines), who we are, how it works, latest news (auto from `src/news/`, max 6), video corner, quotes, what we read, volunteer CTA |
+| `src/index.html` | Home: hero, news strip (auto: two latest headlines), who we are, how it works, latest news (auto from `src/news/`, max 6), quotes, what we read, volunteer CTA |
 | `src/what-happens.html` | What happens in a shared reading group |
 | `src/groups.html` | All nine groups (6 library, 3 Zoom) with times, addresses and booking notes |
 | `src/get-involved.html` | Three ways in: join a group, Reader Leader role + 5-step application, steering group (incl. Fundraising Leader vacancy) |
