@@ -30,6 +30,7 @@ version, so nothing is ever lost.
 | Volunteering / roles / application steps | `src/get-involved.html` |
 | The sample group report (on the What happens page) | `src/_includes/sample-report.njk` |
 | Volunteer resources (reports, texts, forms…) | Managed in a shared Google Drive folder tree, not on the site | — |
+| Zoom group interest form (the list of group names) | `src/join-zoom.html` (the `GROUPS` list in the script at the bottom) |
 | Contact details / phones / email | `src/contact.html` **and** the footer in `src/_includes/base.njk` |
 | Site-wide text (footer, navigation labels) | `src/_includes/base.njk` |
 | Photos and other assets | `assets/img/` (upload via drag-and-drop in GitHub's web UI) |
