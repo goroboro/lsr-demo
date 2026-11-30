@@ -504,8 +504,8 @@ a:hover { color: var(--teal); opacity: 0.85; }
 .quote footer { margin-top: auto; font-weight: 600; color: var(--cream); }
 
 /* Quote carousel (home page) — one quote at a time, from src/quotes/ */
-.quote-carousel { max-width: 46rem; margin: 0 auto; }
-.quote-carousel .quote { min-height: 230px; }
+.quote-carousel { max-width: 62rem; margin: 0 auto; }
+.quote-carousel .quote { min-height: 150px; }
 .quote-carousel .quote[hidden] { display: none; }
 .quote-carousel .quote:not([hidden]) { animation: quote-in 220ms ease; }
 @keyframes quote-in {
