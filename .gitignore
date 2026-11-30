@@ -1,2 +1,5 @@
 node_modules/
 _site/
+# Original video sources (too big for git); web versions live in assets/video/
+assets/*.mov
+assets/*.mp4.source
