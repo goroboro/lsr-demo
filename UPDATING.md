@@ -29,7 +29,7 @@ version, so nothing is ever lost.
 | "What happens in a group" text | `src/what-happens.html` |
 | Volunteering / roles / application steps | `src/get-involved.html` |
 | The sample group report (on the What happens page) | `src/_includes/sample-report.njk` |
-| Volunteer area placeholder text | `src/volunteers-area.html` |
+| Volunteer resources (reports, texts, forms…) | Managed in a shared Google Drive folder tree, not on the site | — |
 | Contact details / phones / email | `src/contact.html` **and** the footer in `src/_includes/base.njk` |
 | Site-wide text (footer, navigation labels) | `src/_includes/base.njk` |
 | Photos and other assets | `assets/img/` (upload via drag-and-drop in GitHub's web UI) |

@@ -30,7 +30,6 @@ npm run serve     # http://localhost:8080 with live reload
 | `src/groups.html` | All nine groups (6 library, 3 Zoom) with times, addresses and booking notes |
 | `src/get-involved.html` | Three ways in: join a group, Reader Leader role + 5-step application, steering group (incl. Fundraising Leader vacancy) |
 | `src/_includes/sample-report.njk` | The sample group report — a component embedded on the What happens page (`what-happens.html#sample-report`) |
-| `src/volunteers-area.html` | Placeholder for the future private volunteer area |
 | `src/contact.html` | Contact form (currently composes a pre-filled email; swap for a real endpoint later), phone numbers, Zoom-link help |
 | `src/news/*.md` | **News posts — one Markdown file each.** New file = new item on the home page automatically (newest first) + its own page. `_template.md` is a fill-in example, never rendered. |
 | `src/quotes/*.md` | **Member quotes — one Markdown file each.** New file = new quote in the home page carousel. Optional `attribution:` in the front matter shows a name/role under the quote. |
@@ -98,8 +97,9 @@ is used site-wide; add a 180px PNG apple-touch-icon when you settle the logo.
 
 **Recommendation: ship the static site first, treat the "application" as phase 2.**
 
-The features you listed (blogging, forms, a volunteer area) do *not* require a
-custom web application to start:
+The features you listed (blogging, forms) do *not* require a
+custom web application to start: (volunteer resources are managed in a
+shared Google Drive folder tree rather than on the site.)
 
 | Need | Static-era solution (this repo) | Phase-2 app feature |
 |---|---|---|
@@ -107,8 +107,8 @@ custom web application to start:
 | Contact form | `contact.html` composes a pre-filled email (works today, zero cost) | Real form endpoint (Netlify Forms / Formspree free tiers) |
 | Volunteer reports | Continue with Google Forms (outputs to a Google Sheet) | Volunteer login; reports submitted in-app; auto-filed to Google Drive via the Sheets/Drive API |
 | Reports in Excel | Keep the current Sheet copy-paste workflow | Reports stored in the Sheet automatically; the app *reads* the Sheet (source of truth) rather than you pasting |
-| File sharing (Dropbox + Drive → Drive) | Consolidate everything into one Google Drive folder tree with a sharing guide; link from the volunteers' area | Drive becomes the backend storage; the app links in |
-| Private volunteer area | `volunteers-area.html` placeholder + shared Drive links | Authenticated area (Google sign-in is a natural fit, given the Drive/Forms consolidation) |
+| File sharing (Dropbox + Drive → Drive) | Consolidate everything into one Google Drive folder tree with a sharing guide; link from the site where useful | Drive becomes the backend storage; the app links in |
+| Volunteer reports | Continue with Google Forms (outputs to a Google Sheet) | Volunteer login; reports submitted in-app; auto-filed to Google Drive via the Sheets/Drive API |
 | Group list | `groups.html` (static) | Optional: groups edited in one place (Sheet/CMS) and rendered |
 
 If phase 2 does proceed, a practical shape is: a small server-rendered app
