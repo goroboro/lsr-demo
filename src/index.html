@@ -85,12 +85,13 @@ description: "Leicestershire Shared Reading runs free, weekly 'Make Friends, wit
           <span class="eyebrow">Latest news</span>
           <h2 id="latest-news">What&rsquo;s been happening at LSR</h2>
         </div>
-        <div class="grid grid-3">
-          {# Newest first; every file in src/news/ appears here automatically (max 6). #}
+        {# Newest first; every file in src/news/ appears here automatically (max 6),
+           as full-width rows on the section background. #}
+        <div class="news-list">
           {% for post in collections.news | first(6) %}
-          <article class="card">
+          <article class="news-row">
             <span class="badge badge-amber">{{ post.data.badge }}</span>
-            <h3><a href="{{ post.url | replace("/", "", 1) }}" style="color:inherit;">{{ post.data.title }}</a></h3>
+            <h3><a href="{{ post.url | replace("/", "", 1) }}">{{ post.data.title }}</a></h3>
             <p>{{ post.data.description }}</p>
           </article>
           {% endfor %}
