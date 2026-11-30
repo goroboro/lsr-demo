@@ -17,6 +17,16 @@ module.exports = function (eleventyConfig) {
       .sort((a, b) => (b.data.date > a.data.date ? 1 : -1))
   );
 
+  // The "strip" collection: one-liner items in src/strip/, shown in the
+  // amber news ribbon on the home page. Order is set by the `order` field
+  // in each file's front matter (lower = first). The file body (Markdown)
+  // is the line itself.
+  eleventyConfig.addCollection("strip", (collection) =>
+    collection
+      .getFilteredByGlob("src/strip/*.md")
+      .sort((a, b) => (a.data.order ?? 99) - (b.data.order ?? 99))
+  );
+
   return {
     dir: {
       input: "src",

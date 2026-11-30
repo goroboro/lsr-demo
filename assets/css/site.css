@@ -321,12 +321,25 @@ a:hover { color: var(--teal); opacity: 0.85; }
 .news-strip .container {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 18px;
-  align-items: center;
+  gap: 8px 0;
+  align-items: baseline;
   padding-top: 12px;
   padding-bottom: 12px;
 }
-.news-strip .dot { width: 7px; height: 7px; border-radius: 50%; background: #2E1D02; flex: none; }
+/* Each line is one flex item (from src/strip/*.md); the bullet is a
+   pseudo-element so it can never drift onto a wrapped line. */
+.strip-item { padding-right: 26px; }
+.strip-item p { margin: 0; }
+.strip-item::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #2E1D02;
+  margin-right: 10px;
+  vertical-align: middle;
+}
 .news-strip a { color: inherit; font-weight: 600; }
 .news-strip strong { font-weight: 700; }
 

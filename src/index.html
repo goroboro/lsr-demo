@@ -21,10 +21,10 @@ description: "Leicestershire Shared Reading runs free, weekly 'Make Friends, wit
 
     <div class="news-strip" role="region" aria-label="Latest news">
       <div class="container">
-        <span class="dot" aria-hidden="true"></span>
-        <span><strong>LSR reaches the finals of the 2026 VAL awards</strong> &mdash; Volunteer-Led Organisation of the Year.</span>
-        <span class="dot" aria-hidden="true"></span>
-        <span>We&rsquo;re looking for new <strong>Reader Leaders</strong> in Glenfield and Loughborough &mdash; <a href="get-involved.html">details inside</a>.</span>
+        {# One-liners from src/strip/*.md (see UPDATING.md). #}
+        {% for item in collections.strip %}
+        <div class="strip-item">{{ item.templateContent | trim | safe }}</div>
+        {% endfor %}
       </div>
     </div>
 
